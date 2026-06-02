@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cinzel", Georgia, serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  
+  --color-maroon: #4A0E0E;
+  --color-maroon-dark: #2A0B0B;
+  --color-gold: #D4AF37;
+  --color-gold-light: #F9F6F0;
+  --color-ivory: #F9F6F0;
+  --color-charcoal: #0C0C0C;
+  --color-charcoal-light: #1A1A1A;
+  --color-sandstone: #E2D1C3;
+}
+
+/* Custom gorgeous animations & custom scroll bars matching Jodhpur sandstones */
+::selection {
+  background-color: var(--color-gold);
+  color: #0C0C0C;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0C0C0C;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-maroon);
+  border: 1px solid var(--color-gold);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-gold);
+}
+
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+}
+
+@keyframes float-safa {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-12px) rotate(1deg); }
+}
+
+@keyframes gold-shimmer {
+  0% { transform: scale(0.95); opacity: 0.3; }
+  50% { transform: scale(1.05); opacity: 0.8; }
+  100% { transform: scale(0.95); opacity: 0.3; }
+}
+
+.gold-particle {
+  animation: gold-shimmer 4s ease-in-out infinite;
+}
+
+.luxury-glow {
+  box-shadow: 0 0 30px rgba(212, 175, 55, 0.15);
+}
